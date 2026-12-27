@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1280, initial-scale=1.0" />
+  <title>가정에서 함께하기</title>
+  <style>
+    .slide-04 {
+      position: relative;
+      width: 1280px;
+      height: 720px;
+      box-sizing: border-box;
+      overflow: hidden;
+      background: #FAF7F2;
+      color: #1B3A34;
+      font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+      padding: 58px 72px 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .slide-04 .top-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #2E6F5E 0%, #D4943A 55%, #C95F3B 100%);
+    }
+
+    .slide-04 .header .eyebrow {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #C95F3B;
+      margin-bottom: 12px;
+    }
+
+    .slide-04 .header h2 {
+      margin: 0;
+      font-family: 'Gowun Batang', 'Nanum Myeongjo', 'Batang', 'Georgia', serif;
+      font-size: 40px;
+      line-height: 1.28;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #16302B;
+    }
+
+    .slide-04 .cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      margin: 24px 0 22px;
+    }
+
+    .slide-04 .panel {
+      border-radius: 22px;
+      padding: 28px 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .slide-04 .panel.do {
+      background: #FFFFFF;
+      border: 1.5px solid #C6DFD3;
+      box-shadow: 0 10px 26px rgba(46, 111, 94, 0.06);
+    }
+
+    .slide-04 .panel.avoid {
+      background: #FFFFFF;
+      border: 1.5px solid #EED0C5;
+      box-shadow: 0 10px 26px rgba(201, 95, 59, 0.06);
+    }
+
+    .slide-04 .panel-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #EFEAE2;
+    }
+
+    .slide-04 .pill-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .slide-04 .panel.do .pill-icon { background: #EAF3EF; color: #2E6F5E; }
+    .slide-04 .panel.avoid .pill-icon { background: #FBEDE7; color: #C95F3B; }
+
+    .slide-04 .panel-head h3 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+      color: #16302B;
+    }
+
+    .slide-04 .list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .slide-04 .list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 16.5px;
+      line-height: 1.5;
+      color: #2E423C;
+      word-break: keep-all;
+    }
+
+    .slide-04 .bullet {
+      flex-shrink: 0;
+      margin-top: 6px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+
+    .slide-04 .panel.do .bullet { background: #2E6F5E; }
+    .slide-04 .panel.avoid .bullet { background: #C95F3B; }
+
+    .slide-04 .list li strong {
+      font-weight: 700;
+      color: #16302B;
+    }
+
+    .slide-04 .note {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      background: #FDF4E3;
+      border: 1px solid #EED9AF;
+      border-radius: 16px;
+      padding: 18px 26px;
+      font-size: 16px;
+      color: #5C4315;
+    }
+
+    .slide-04 .note-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .slide-04 .note-badge {
+      background: #D4943A;
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body style="margin:0;background:#EDE7DD;">
+  <section class="slide slide-04" data-title="가정에서 함께하기">
+    <div class="top-bar"></div>
+
+    <div class="header">
+      <div class="eyebrow">03 · 가정 연계 안내</div>
+      <h2>집에서 실천하는 부담 없는 독서 환경 팁</h2>
+    </div>
+
+    <div class="cols">
+      <div class="panel do">
+        <div class="panel-head">
+          <div class="pill-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </div>
+          <h3>이렇게 응원해 주세요</h3>
+        </div>
+        <ul class="list">
+          <li><span class="bullet"></span><span><strong>잠들기 전 15분</strong>, 가족이 각자 책을 펼치는 시간을 만들어 주세요.</span></li>
+          <li><span class="bullet"></span><span>만화·그림책도 존중하며 <strong>아이가 직접 고르는 경험</strong>을 지켜 주세요.</span></li>
+          <li><span class="bullet"></span><span>다 읽은 뒤에는 가볍게 한마디: <strong>“어느 장면이 제일 기억나?”</strong></span></li>
+          <li><span class="bullet"></span><span>동네 도서관 나들이를 <strong>한 달에 한 번</strong> 작은 소풍처럼 즐겨 주세요.</span></li>
+        </ul>
+      </div>
+
+      <div class="panel avoid">
+        <div class="panel-head">
+          <div class="pill-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"/>
+              <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+          </div>
+          <h3>이런 말은 잠시 아껴 주세요</h3>
+        </div>
+        <ul class="list">
+          <li><span class="bullet"></span><span>“오늘 몇 쪽까지 읽었어?” 같은 <strong>분량 중심의 확인</strong></span></li>
+          <li><span class="bullet"></span><span>책을 덮자마자 <strong>긴 독후감이나 줄거리 요약</strong>을 요구하기</span></li>
+          <li><span class="bullet"></span><span>“만화 말고 글밥 많은 책 읽어”처럼 <strong>다른 아이와 비교</strong>하기</span></li>
+          <li><span class="bullet"></span><span>어른이 스마트폰을 보며 <strong>“너는 책 읽어”</strong>라고 말하기</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="note">
+      <div class="note-left">
+        <span class="note-badge">학급 소통</span>
+        <span>매월 말 <strong>독서 알림장</strong>을 통해 아이가 좋아한 분야와 가정 연계 추천 도서를 안내해 드립니다.</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

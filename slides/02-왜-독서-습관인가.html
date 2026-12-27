@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1280, initial-scale=1.0" />
+  <title>왜 독서 습관인가</title>
+  <style>
+    .slide-02 {
+      position: relative;
+      width: 1280px;
+      height: 720px;
+      box-sizing: border-box;
+      overflow: hidden;
+      background: #FAF7F2;
+      color: #1B3A34;
+      font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+      padding: 58px 72px 52px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .slide-02 .top-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #1B3A34 0%, #2E6F5E 65%, #D4943A 100%);
+    }
+
+    .slide-02 .header .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #C95F3B;
+      margin-bottom: 12px;
+    }
+
+    .slide-02 .header h2 {
+      margin: 0;
+      font-family: 'Gowun Batang', 'Nanum Myeongjo', 'Batang', 'Georgia', serif;
+      font-size: 40px;
+      line-height: 1.28;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #16302B;
+      word-break: keep-all;
+    }
+
+    .slide-02 .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin: 28px 0 26px;
+    }
+
+    .slide-02 .card {
+      background: #FFFFFF;
+      border: 1px solid #E6DDD0;
+      border-radius: 22px;
+      padding: 32px 28px 28px;
+      box-shadow: 0 10px 26px rgba(27, 58, 52, 0.05);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .slide-02 .card-num {
+      position: absolute;
+      top: 26px;
+      right: 26px;
+      font-family: 'Gowun Batang', 'Georgia', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #C9BFA9;
+    }
+
+    .slide-02 .icon-wrap {
+      width: 60px;
+      height: 60px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+    }
+
+    .slide-02 .icon-wrap.sage { background: #EAF3EF; color: #2E6F5E; }
+    .slide-02 .icon-wrap.terra { background: #FBEDE7; color: #C95F3B; }
+    .slide-02 .icon-wrap.amber { background: #FDF4E3; color: #B97D25; }
+
+    .slide-02 .card h3 {
+      margin: 0 0 12px;
+      font-size: 24px;
+      font-weight: 700;
+      color: #16302B;
+      letter-spacing: -0.015em;
+    }
+
+    .slide-02 .card p {
+      margin: 0 0 18px;
+      font-size: 16.5px;
+      line-height: 1.65;
+      color: #4D5D58;
+      word-break: keep-all;
+      flex: 1;
+    }
+
+    .slide-02 .chip {
+      align-self: flex-start;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #F4EFE7;
+      color: #3C524C;
+    }
+
+    .slide-02 .impact-bar {
+      background: linear-gradient(120deg, #1B3A34 0%, #244F46 100%);
+      color: #FAF7F2;
+      border-radius: 20px;
+      padding: 26px 36px;
+      display: grid;
+      grid-template-columns: 1.2fr auto 1.4fr;
+      align-items: center;
+      gap: 28px;
+      box-shadow: 0 14px 30px rgba(22, 48, 43, 0.14);
+    }
+
+    .slide-02 .impact-lead .label {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: #F4D8A8;
+      margin-bottom: 6px;
+    }
+
+    .slide-02 .impact-lead .big {
+      font-family: 'Gowun Batang', 'Nanum Myeongjo', serif;
+      font-size: 27px;
+      font-weight: 700;
+      color: #FFFDF9;
+    }
+
+    .slide-02 .impact-sep {
+      width: 1px;
+      height: 54px;
+      background: rgba(250, 247, 242, 0.22);
+    }
+
+    .slide-02 .impact-stats {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .slide-02 .stat {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .slide-02 .stat strong {
+      font-size: 32px;
+      font-weight: 800;
+      color: #F4D8A8;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .slide-02 .stat span {
+      font-size: 14px;
+      color: rgba(250, 247, 242, 0.8);
+    }
+
+    .slide-02 .stat-eq {
+      font-size: 22px;
+      color: rgba(250, 247, 242, 0.4);
+      font-weight: 300;
+    }
+  </style>
+</head>
+<body style="margin:0;background:#EDE7DD;">
+  <section class="slide slide-02" data-title="왜 독서 습관인가">
+    <div class="top-bar"></div>
+
+    <div class="header">
+      <div class="eyebrow">01 · 배경과 목표</div>
+      <h2>매일 15분 독서가 아이에게 남기는 세 가지 힘</h2>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card-num">01</div>
+        <div class="icon-wrap sage" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            <line x1="9" y1="7" x2="16" y2="7"/>
+            <line x1="9" y1="11" x2="14" y2="11"/>
+          </svg>
+        </div>
+        <h3>어휘력과 문해력</h3>
+        <p>새로운 단어를 문맥 속에서 자연스럽게 익히며, 모든 교과 학습의 바탕이 되는 읽고 이해하는 힘을 키웁니다.</p>
+        <span class="chip">학습 기초 체력</span>
+      </article>
+
+      <article class="card">
+        <div class="card-num">02</div>
+        <div class="icon-wrap terra" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3 3"/>
+          </svg>
+        </div>
+        <h3>집중력과 사고력</h3>
+        <p>짧고 빠른 자극에서 잠시 벗어나, 한 편의 이야기를 끝까지 따라가며 스스로 질문하고 생각하는 긴 호흡을 연습합니다.</p>
+        <span class="chip">깊은 몰입 경험</span>
+      </article>
+
+      <article class="card">
+        <div class="card-num">03</div>
+        <div class="icon-wrap amber" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            <path d="M8 10h8"/>
+            <path d="M8 14h5"/>
+          </svg>
+        </div>
+        <h3>공감과 자기 표현</h3>
+        <p>책 속 인물의 마음을 헤아리며 타인을 이해하고, 느낀 점을 말과 글로 차분히 표현하는 자신감이 자랍니다.</p>
+        <span class="chip">따뜻한 소통력</span>
+      </article>
+    </div>
+
+    <div class="impact-bar">
+      <div class="impact-lead">
+        <div class="label">작은 습관의 누적 힘</div>
+        <div class="big">“많이”보다 “매일”이<br />아이를 바꿉니다</div>
+      </div>
+      <div class="impact-sep"></div>
+      <div class="impact-stats">
+        <div class="stat">
+          <strong>15분</strong>
+          <span>하루 짧은 독서</span>
+        </div>
+        <div class="stat-eq">×</div>
+        <div class="stat">
+          <strong>365일</strong>
+          <span>꾸준한 리듬</span>
+        </div>
+        <div class="stat-eq">=</div>
+        <div class="stat">
+          <strong>약 90시간</strong>
+          <span>한 해 15~25권의 만남</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1280, initial-scale=1.0" />
+  <title>연간 일정과 마무리</title>
+  <style>
+    .slide-05 {
+      position: relative;
+      width: 1280px;
+      height: 720px;
+      box-sizing: border-box;
+      overflow: hidden;
+      background: #FAF7F2;
+      color: #1B3A34;
+      font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+      padding: 58px 72px 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .slide-05 .top-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #1B3A34 0%, #C95F3B 50%, #D4943A 100%);
+    }
+
+    .slide-05 .header .eyebrow {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #C95F3B;
+      margin-bottom: 12px;
+    }
+
+    .slide-05 .header h2 {
+      margin: 0;
+      font-family: 'Gowun Batang', 'Nanum Myeongjo', 'Batang', 'Georgia', serif;
+      font-size: 40px;
+      line-height: 1.28;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #16302B;
+    }
+
+    .slide-05 .roadmap {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin: 24px 0 24px;
+    }
+
+    .slide-05 .phase {
+      background: #FFFFFF;
+      border: 1px solid #E6DDD0;
+      border-radius: 20px;
+      padding: 24px 22px;
+      box-shadow: 0 8px 20px rgba(27, 58, 52, 0.04);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .slide-05 .phase::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+    }
+
+    .slide-05 .phase.p1::before { background: #1B3A34; }
+    .slide-05 .phase.p2::before { background: #2E6F5E; }
+    .slide-05 .phase.p3::before { background: #D4943A; }
+    .slide-05 .phase.p4::before { background: #C95F3B; }
+
+    .slide-05 .period {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+
+    .slide-05 .phase.p1 .period { color: #1B3A34; }
+    .slide-05 .phase.p2 .period { color: #2E6F5E; }
+    .slide-05 .phase.p3 .period { color: #B47920; }
+    .slide-05 .phase.p4 .period { color: #C95F3B; }
+
+    .slide-05 .phase h3 {
+      margin: 0 0 10px;
+      font-size: 21px;
+      font-weight: 700;
+      color: #16302B;
+    }
+
+    .slide-05 .phase p {
+      margin: 0;
+      font-size: 15.5px;
+      line-height: 1.6;
+      color: #4D5D58;
+      word-break: keep-all;
+    }
+
+    .slide-05 .closing {
+      position: relative;
+      background:
+        radial-gradient(circle at 90% 20%, rgba(212, 148, 58, 0.24) 0%, rgba(212, 148, 58, 0) 45%),
+        linear-gradient(125deg, #16332D 0%, #214C43 100%);
+      color: #FAF7F2;
+      border-radius: 24px;
+      padding: 36px 44px;
+      display: grid;
+      grid-template-columns: 1.55fr 0.85fr;
+      align-items: center;
+      gap: 36px;
+      box-shadow: 0 18px 36px rgba(22, 48, 43, 0.16);
+    }
+
+    .slide-05 .quote-mark {
+      font-family: 'Georgia', serif;
+      font-size: 56px;
+      line-height: 0.6;
+      color: #E8B25D;
+      opacity: 0.7;
+      margin-bottom: 12px;
+    }
+
+    .slide-05 blockquote {
+      margin: 0 0 12px;
+      font-family: 'Gowun Batang', 'Nanum Myeongjo', 'Batang', serif;
+      font-size: 29px;
+      line-height: 1.42;
+      font-weight: 700;
+      color: #FFFDF9;
+      word-break: keep-all;
+    }
+
+    .slide-05 .quote-sub {
+      margin: 0;
+      font-size: 16px;
+      color: rgba(250, 247, 242, 0.78);
+    }
+
+    .slide-05 .qa-box {
+      background: rgba(250, 247, 242, 0.08);
+      border: 1px solid rgba(250, 247, 242, 0.2);
+      border-radius: 18px;
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .slide-05 .qa-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #F4D8A8;
+    }
+
+    .slide-05 .qa-desc {
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: rgba(250, 247, 242, 0.85);
+      word-break: keep-all;
+    }
+
+    .slide-05 .qa-meta {
+      margin-top: 6px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(250, 247, 242, 0.16);
+      font-size: 14px;
+      color: #FAF7F2;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body style="margin:0;background:#EDE7DD;">
+  <section class="slide slide-05" data-title="연간 일정과 마무리">
+    <div class="top-bar"></div>
+
+    <div class="header">
+      <div class="eyebrow">04 · 향후 계획 및 질의응답</div>
+      <h2>함께 만들어 가는 한 해 독서 여정</h2>
+    </div>
+
+    <div class="roadmap">
+      <div class="phase p1">
+        <div class="period">3~4월 · 시작하기</div>
+        <h3>내 취향 책 찾기</h3>
+        <p>학급 문고 개관과 아침 독서 루틴 안착, 나의 독서 성향 카드를 작성합니다.</p>
+      </div>
+      <div class="phase p2">
+        <div class="period">5~6월 · 습관 다지기</div>
+        <h3>가족 추천 책의 날</h3>
+        <p>완독 스티커 릴레이와 부모님이 추천하는 인생 책 소개 주간을 운영합니다.</p>
+      </div>
+      <div class="phase p3">
+        <div class="period">7월 · 나누기</div>
+        <h3>올해의 한 문장</h3>
+        <p>한 학기 동안 모은 기록장에서 가장 좋아하는 문장을 뽑아 교실 전시회를 엽니다.</p>
+      </div>
+      <div class="phase p4">
+        <div class="period">2학기 · 확장하기</div>
+        <h3>작은 북토크</h3>
+        <p>주제별 프로젝트 독서를 거쳐 관심 있는 친구들끼리 이야기를 나누는 시간을 갖습니다.</p>
+      </div>
+    </div>
+
+    <div class="closing">
+      <div>
+        <div class="quote-mark">“</div>
+        <blockquote>아이는 책을 읽으라는 말이 아니라,<br />책 읽는 어른의 모습을 보고 자랍니다.</blockquote>
+        <p class="quote-sub">오늘부터 아이 옆에서 작은 15분을 함께 열어 주세요. 감사합니다.</p>
+      </div>
+      <div class="qa-box">
+        <div class="qa-title">질의응답 · 다시 보기</div>
+        <div class="qa-desc">궁금하신 점을 편하게 질문해 주세요.<br />화면 하단 [QR] 버튼으로 오늘 자료를 다시 열어볼 수 있습니다.</div>
+        <div class="qa-meta">{{presenter}} · {{date}}</div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
